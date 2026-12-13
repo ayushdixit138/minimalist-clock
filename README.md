@@ -12,10 +12,14 @@ A lightweight, offline, borderless desktop clock built with Python and `tkinter`
 - **Customizable Display:** Switch between 12-hour and 24-hour formats, toggle seconds on or off, and adjust window opacity (`100%`, `85%`, `60%`).
 - **Persistent Settings:** Automatically saves window coordinates, dimensions, display preferences, selected audio path, and alarms to `%APPDATA%\FloatingClock\clock_config.json`.
 
-## Requirements
+## Requirements MinimalistClock.exe
 
 - Windows (uses `winsound` for audio playback; falls back to system bell on other platforms)
 - Python 3.8+ (uses only standard library modules: `tkinter`, `json`, `datetime`, `os`, `sys`, `winsound`)
+
+  
+## Note 
+- For users without Python use MinimalistClock.exe, I haven't tested it on a system without python but it should work.
 
 ## Usage
 
